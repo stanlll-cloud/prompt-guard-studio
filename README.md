@@ -1,4 +1,4 @@
-# Prompt 安全扫描与合规工作台（Prompt Guard Studio）
+# Prompt 安全扫描工作台
 
 零第三方依赖的轻量级 AI Prompt 注入检测、高危工具诱导拦截与云凭证/隐私自动脱敏工作台，适用于 Agent 应用上线前安全自检与提示词网关审计。
 
